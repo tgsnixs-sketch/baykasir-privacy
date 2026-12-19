@@ -113,5 +113,5 @@ Versi terbaru akan dipublikasikan melalui halaman Kebijakan Privasi ini.
 
 **Pengembang:** CV. Fhienixs Solusindo  
 **Nama Aplikasi:** Bay Kasir - Offline Toko & Warung  
-**Email:** [ISI EMAIL RESMI PENGEMBANG]
+**Email:** fn.solusindo.grup@gmail.com
 
